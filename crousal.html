@@ -1,197 +1,261 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Crousal</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-  </head>
 
-  <body>
-    <div class="container-fluid">
-      <!-- =========================nav row start============================== -->
-      <div class="row">
-        <nav class="navbar navbar-dark navbar-expand-lg bg-dark px-3">
-          <div class="container-fluid">
-            <a class="navbar-brand fs-2" href="#">Crousal</a>
-            <button
-              class="navbar-toggler"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#navbarSupportedContent"
-              aria-controls="navbarSupportedContent"
-              aria-expanded="false"
-              aria-label="Toggle navigation"
-            >
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                <li class="nav-item">
-                  <a class="nav-link active" aria-current="page" href="#"
-                    >Home</a
-                  >
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#">Link</a>
-                </li>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crousal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
 
-                <li class="nav-item">
-                  <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-                </li>
-              </ul>
-              <form class="d-flex" role="search">
-                <input
-                  class="form-control me-2 fs-5"
-                  type="search"
-                  placeholder="Search"
-                  aria-label="Search"
-                />
-                <button class="btn btn-outline-success fs-5" type="submit">
-                  Search
-                </button>
-              </form>
-            </div>
+<body>
+  <div class="container-fluid">
+    <!-- =========================nav row start============================== -->
+    <div id="hero" class="row ">
+      <nav class="navbar navbar-dark navbar-expand-lg bg-dark px-3">
+        <div class="container-fluid">
+          <a class="navbar-brand fs-2" href="#">Crousal</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Link</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2 fs-5" type="search" placeholder="Search" aria-label="Search" />
+              <button class="btn btn-outline-success fs-5" type="submit">
+                Search
+              </button>
+            </form>
           </div>
-        </nav>
-      </div>
-      <!-- ==========================nav row ended========================================= -->
-
-      <!-- ==========================CROUSAL ROW START============================================= -->
-
-      <div class="row">
-        <div class="col-lg-12 p-0">
-          <!-- ==========================CROUSAL START============================================= -->
-
-          <div
-            id="carouselExampleCaptions"
-            class="carousel slide"
-            data-bs-ride="carousel"
-          >
-            <div class="carousel-indicators">
-              <button
-                type="button"
-                data-bs-target="#carouselExampleCaptions"
-                data-bs-slide-to="0"
-                class="active"
-                aria-current="true"
-                aria-label="Slide 1"
-              ></button>
-              <button
-                type="button"
-                data-bs-target="#carouselExampleCaptions"
-                data-bs-slide-to="1"
-                aria-label="Slide 2"
-              ></button>
-              <button
-                type="button"
-                data-bs-target="#carouselExampleCaptions"
-                data-bs-slide-to="2"
-                aria-label="Slide 3"
-              ></button>
-            </div>
-            <div class="carousel-inner">
-              <div class="carousel-item active">
-                <img src="/slide_bg.jpg" class="d-block w-100" alt="..." />
-                <div class="carousel-caption d-none text-start d-md-block">
-                  <div class="txt_bx">
-                    <h5 class="display-4">Example headline.</h5>
-                    <p class="fs-5">
-                      Some representative placeholder content for the first
-                      slide of the carousel.
-                    </p>
-                    <button class="btn fs-4 btn-primary">Sign up today</button>
-                  </div>
-                </div>
-              </div>
-              <div class="carousel-item">
-                <img src="/slide_bg.jpg" class="d-block w-100" alt="..." />
-                <div class="carousel-caption text-center d-none d-md-block">
-                  <div class="txt_bx">
-                    <h5 class="display-4">Another example headline.</h5>
-                    <p class="fs-4">
-                      Cras justo odio, dapibus ac facilisis in, egestas eget
-                      quam. Donec id elit non mi porta gravida at eget metus.
-                      Nullam id dolor id nibh ultricies vehicula ut id elit.
-                    </p>
-                    <button class="btn fs-4 btn-primary">Learn More</button>
-                  </div>
-                </div>
-              </div>
-              <div class="carousel-item">
-                <img src="/slide_bg.jpg" class="d-block w-100" alt="..." />
-                <div class="carousel-caption text-end d-none d-md-block">
-                  <div class="txt_bx">
-                    <h5 class="display-4">Third slide label</h5>
-                    <p class="fs-5">
-                      Some representative placeholder content for the third
-                      slide.
-                    </p>
-                    <button class="btn btn-primary fs-4">Browse gallery</button>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <button
-              class="carousel-control-prev"
-              type="button"
-              data-bs-target="#carouselExampleCaptions"
-              data-bs-slide="prev"
-            >
-              <span
-                class="carousel-control-prev-icon"
-                aria-hidden="true"
-              ></span>
-              <span class="visually-hidden">Previous</span>
-            </button>
-            <button
-              class="carousel-control-next"
-              type="button"
-              data-bs-target="#carouselExampleCaptions"
-              data-bs-slide="next"
-            >
-              <span
-                class="carousel-control-next-icon"
-                aria-hidden="true"
-              ></span>
-              <span class="visually-hidden">Next</span>
-            </button>
-          </div>
-          <!-- ==========================CROUSAL end============================================= -->
         </div>
+      </nav>
+    </div>
+    <!-- ==========================nav row ended========================================= -->
+
+    <!-- ==========================CROUSAL ROW START============================================= -->
+
+    <div  class="row">
+      <div class="col-lg-12 p-0">
+        <!-- ==========================CROUSAL START============================================= -->
+
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+              aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+              aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+              aria-label="Slide 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="/slide_bg.jpg" class="d-block w-100" alt="..." />
+              <div class="carousel-caption d-none text-start d-md-block">
+                <div class="txt_bx">
+                  <h5 class="display-4">Example headline.</h5>
+                  <p class="fs-4">
+                    Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at
+                    eget metus. Nullam id dolor id nibh ultricies vehicula ut id elit.
+
+
+
+                  </p>
+                  <button class="btn fs-4 btn-primary">Sign up today</button>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="/slide_bg.jpg" class="d-block w-100" alt="..." />
+              <div class="carousel-caption text-center d-none d-md-block">
+                <div class="txt_bx">
+                  <h5 class="display-4">Another example headline.</h5>
+                  <p class="fs-4">
+                    Cras justo odio, dapibus ac facilisis in, egestas eget
+                    quam. Donec id elit non mi porta gravida at eget metus.
+                    Nullam id dolor id nibh ultricies vehicula ut id elit.
+                  </p>
+                  <button class="btn fs-4 btn-primary">Learn More</button>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="/slide_bg.jpg" class="d-block w-100" alt="..." />
+              <div class="carousel-caption text-end d-none d-md-block">
+                <div class="txt_bx">
+                  <h5 class="display-4">Third slide label</h5>
+                  <p class="fs-4">
+                    Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at
+                    eget metus. Nullam id dolor id nibh ultricies vehicula ut id elit.
+
+
+
+                  </p>
+                  <button class="btn btn-primary fs-4">Browse gallery</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+        <!-- ==========================CROUSAL end============================================= -->
       </div>
+    </div>
 
-      <!-- ==========================CROUSAL ROW end============================================= -->
+    <!-- ==========================CROUSAL ROW end============================================= -->
 
-      <!-- ==========================profile pic ROW started============================================= -->
-      <div class="row">
-        <div class="col-lg-4">
-         <div class="card px-4">
+    <!-- ==========================profile pic ROW started============================================= -->
+    <div class="container">
+      <div class="row mt-5 ">
+        <div class="col-lg-4 ">
+          <div class="card px-4">
             <div class="card-body d-flex text-center flex-column justify-content-center align-items-center">
-                 <div class="rounded-circle">
-            <img
-              src="https://tse1.mm.bing.net/th/id/OIP.hCfHyL8u8XAbreXuaiTMQgHaHZ?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3"
-              class="rounded-circle"
-              width="200"
-              height="200"
-            />
+              <div class="rounded-circle">
+                <img
+                  src="https://tse1.mm.bing.net/th/id/OIP.hCfHyL8u8XAbreXuaiTMQgHaHZ?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3"
+                  class="rounded-circle" width="200" height="200" />
+              </div>
+              <h1>Heading</h1>
+              <p class="fs-5">Donec sed odio dui. Etiam porta sem malesuada magna mollis euismod. Nullam id dolor id nibh ultricies
+                vehicula ut id elit. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Praesent commodo
+                cursus
+                magna.</p>
+              <button class="btn btn-secondary fs-5">View details >> </button>
+            </div>
           </div>
-          <h1>Heading</h1>
-          <p>Donec sed odio dui. Etiam porta sem malesuada magna mollis euismod. Nullam id dolor id nibh ultricies vehicula ut id elit. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Praesent commodo cursus magna.</p>
-           <button class="btn btn-secondary">View details >> </button>
         </div>
-         </div>
+        <!-- =========card1 done============ -->
+        <div class="col-lg-4">
+          <div class="card px-4">
+            <div class="card-body d-flex text-center flex-column justify-content-center align-items-center">
+              <div class="rounded-circle">
+                <img
+                  src="https://tse1.mm.bing.net/th/id/OIP.hCfHyL8u8XAbreXuaiTMQgHaHZ?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3"
+                  class="rounded-circle" width="200" height="200" />
+              </div>
+              <h1>Heading</h1>
+              <p class="fs-5">Donec sed odio dui. Etiam porta sem malesuada magna mollis euismod. Nullam id dolor id nibh ultricies
+                vehicula ut id elit. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Praesent commodo
+                cursus
+                magna.</p>
+              <button class="btn btn-secondary fs-5">View details >> </button>
+            </div>
+          </div>
+
         </div>
-        <div class="col-lg-4"></div>
-        <div class="col-lg-4"></div>
+        <!-- ==========card2 done============== -->
+        <div class="col-lg-4 mb-5">
+          <div class="card px-4">
+            <div class="card-body d-flex text-center flex-column justify-content-center align-items-center">
+              <div class="rounded-circle">
+                <img
+                  src="https://tse1.mm.bing.net/th/id/OIP.hCfHyL8u8XAbreXuaiTMQgHaHZ?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3"
+                  class="rounded-circle" width="200" height="200" />
+              </div>
+              <h1>Heading</h1>
+              <p class="fs-5">Donec sed odio dui. Etiam porta sem malesuada magna mollis euismod. Nullam id dolor id nibh ultricies
+                vehicula ut id elit. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Praesent commodo
+                cursus
+                magna.</p>
+              <button class="btn btn-secondary fs-5">View details >> </button>
+            </div>
+          </div>
+
+        </div>
+        <!-- ===========card 3 done============== -->
+        <hr id="horizontal-row">
       </div>
 
       <!-- ==========================profile pic ROW ended============================================= -->
+      <!-- ==============================split section ( 7:5 ) no1====================================== -->
+      <div class="row split-section no1">
+        <div class="col-lg-7 d-flex flex-column justify-content-center">
+          <h1 class="display-4 text-secondary"><span class="text-body-tertiary">First featurette heading. </span> It'll
+            blow your mind.</h1>
+          <p class="fs-5">Donec ullamcorper nulla non metus auctor fringilla. Vestibulum id ligula porta felis euismod semper.
+            Praesent commodo cursus magna, vel scelerisque nisl consectetur. Fusce dapibus, tellus ac cursus commodo.
+          </p>
+
+        </div>
+        <div class="col-lg-5">
+          <img
+            src="data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%22500%22%20height%3D%22500%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20500%20500%22%20preserveAspectRatio%3D%22none%22%3E%3Cdefs%3E%3Cstyle%20type%3D%22text%2Fcss%22%3E%23holder_19efa3820d2%20text%20%7B%20fill%3A%23AAAAAA%3Bfont-weight%3Abold%3Bfont-family%3AArial%2C%20Helvetica%2C%20Open%20Sans%2C%20sans-serif%2C%20monospace%3Bfont-size%3A25pt%20%7D%20%3C%2Fstyle%3E%3C%2Fdefs%3E%3Cg%20id%3D%22holder_19efa3820d2%22%3E%3Crect%20width%3D%22500%22%20height%3D%22500%22%20fill%3D%22%23EEEEEE%22%3E%3C%2Frect%3E%3Cg%3E%3Ctext%20x%3D%22185.1145782470703%22%20y%3D%22261.20000076293945%22%3E500x500%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+            alt="" width="100%" />
+        </div>
+        <hr id="horizontal-row">
+      </div>
+
+      <!-- ==============================split section ( 5:7 ) no2====================================== -->
+      <div class="row split-section">
+        <div class="col-lg-5">
+          <img
+            src="data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%22500%22%20height%3D%22500%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20500%20500%22%20preserveAspectRatio%3D%22none%22%3E%3Cdefs%3E%3Cstyle%20type%3D%22text%2Fcss%22%3E%23holder_19efa3820d2%20text%20%7B%20fill%3A%23AAAAAA%3Bfont-weight%3Abold%3Bfont-family%3AArial%2C%20Helvetica%2C%20Open%20Sans%2C%20sans-serif%2C%20monospace%3Bfont-size%3A25pt%20%7D%20%3C%2Fstyle%3E%3C%2Fdefs%3E%3Cg%20id%3D%22holder_19efa3820d2%22%3E%3Crect%20width%3D%22500%22%20height%3D%22500%22%20fill%3D%22%23EEEEEE%22%3E%3C%2Frect%3E%3Cg%3E%3Ctext%20x%3D%22185.1145782470703%22%20y%3D%22261.20000076293945%22%3E500x500%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+            alt="" width="100%" />
+        </div>
+        <div class="col-lg-7 d-flex flex-column justify-content-center">
+          <h1 class="display-4 text-secondary"><span class="text-body-tertiary">Oh yeah, it's that good. </span> See for
+            yourself.</h1>
+          <p class="fs-5">Donec ullamcorper nulla non metus auctor fringilla. Vestibulum id ligula porta felis euismod semper.
+            Praesent commodo cursus magna, vel scelerisque nisl consectetur. Fusce dapibus, tellus ac cursus commodo.
+          </p>
+
+        </div>
+        <hr id="horizontal-row">
+
+      </div>
+
+      <!-- ==============================split section ( 7:5 ) no3====================================== -->
+
+      <div class="row split-section ">
+        <div class="col-lg-7 d-flex flex-column justify-content-center">
+          <h1 class="display-4 text-secondary"><span class="text-body-tertiary">And lastly, this one. </span> Checkmate.
+          </h1>
+          <p class="fs-5">Donec ullamcorper nulla non metus auctor fringilla. Vestibulum id ligula porta felis euismod semper.
+            Praesent commodo cursus magna, vel scelerisque nisl consectetur. Fusce dapibus, tellus ac cursus commodo.
+          </p>
+
+        </div>
+        <div class="col-lg-5">
+          <img
+            src="data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%22500%22%20height%3D%22500%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20500%20500%22%20preserveAspectRatio%3D%22none%22%3E%3Cdefs%3E%3Cstyle%20type%3D%22text%2Fcss%22%3E%23holder_19efa3820d2%20text%20%7B%20fill%3A%23AAAAAA%3Bfont-weight%3Abold%3Bfont-family%3AArial%2C%20Helvetica%2C%20Open%20Sans%2C%20sans-serif%2C%20monospace%3Bfont-size%3A25pt%20%7D%20%3C%2Fstyle%3E%3C%2Fdefs%3E%3Cg%20id%3D%22holder_19efa3820d2%22%3E%3Crect%20width%3D%22500%22%20height%3D%22500%22%20fill%3D%22%23EEEEEE%22%3E%3C%2Frect%3E%3Cg%3E%3Ctext%20x%3D%22185.1145782470703%22%20y%3D%22261.20000076293945%22%3E500x500%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+            alt="" width="100%" />
+        </div>
+        <hr id="horizontal-row">
+      </div>
+      <div class="d-flex  fs-5 justify-content-between align-items-center split-section">
+        <p class="mb-0">
+          © 2017-2018 Company, Inc. ·
+          <a href="#">Privacy</a> ·
+          <a href="#">Terms</a>
+        </p>
+
+        <a href="#hero">Back to Top</a>
+      </div>
     </div>
-  </body>
+  </div>
+</body>
+
 </html>

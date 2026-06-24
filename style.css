@@ -1,5 +1,5 @@
 #carouselExampleCaptions img{
-height: 89vh;
+height: 89.3vh;
 width: 100%;
 } 
 
@@ -25,4 +25,21 @@ background-color: rgba(0, 0, 0, 0.3);
 }
 .card{
     border:none;
+}
+#horizontal-row{
+    margin-top: 16vh;
+}
+
+.split-section h1{
+    font-weight: 500;
+}
+.split-section{
+    margin-bottom: 10vh;
+}
+.no1{
+    margin-top: 10vh;
+    
+}
+.split-section a{
+    text-decoration: none;
 }
