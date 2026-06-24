@@ -1,0 +1,28 @@
+#carouselExampleCaptions img{
+height: 89vh;
+width: 100%;
+} 
+
+
+
+.carousel-item  .carousel-caption{
+    height: 100%;
+    width: 100%;
+    left: 0;
+    top: 0;
+background-color: rgba(0, 0, 0, 0.3);
+}
+
+.carousel-item  .carousel-caption .txt_bx{
+   margin-top: 20%;
+   padding: 0 10%;
+   
+}
+
+.carousel-item  .carousel-caption .txt_bx h5{
+
+    font-weight: 400;
+}
+.card{
+    border:none;
+}
